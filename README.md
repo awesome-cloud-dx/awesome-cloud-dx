@@ -48,6 +48,7 @@ Unlike the first category, these don't automatically configure your cloud accoun
 - [Dokku](https://dokku.com/) - OSS self-hostable Heroku
 - [Coolify](https://www.producthunt.com/posts/coolify) - An open-source & self-hostable Heroku, Netlify alternative
 - [Kubero](https://www.kubero.dev/) - PaaS for Kubernetes. Use Heroku Workflows to deploy your App
+- [Shipkeep](https://github.com/shipkeepdev/shipkeep) - Deploy apps to your own Linux servers from a GitHub repository or a Docker image
 
   
 # Internal Developer Portals / Service catalogs
